@@ -1,0 +1,7 @@
+# Ignore all .npy files
+*.npy
+# SwinFIR weights are >100 MB (GitHub limit); download them from the SwinFIR release and place them here
+sr_weight/x2/SwinFIR_SRx2.pth
+sr_weight/x3/SwinFIR_SRx3.pth
+sr_weight/x4/SwinFIR_SRx4.pth
+__pycache__/
